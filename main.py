@@ -15,9 +15,8 @@ of trusting the exit code or the green checkmark.
 import os
 
 RULE = (
-    "Treat every success as unproven until you can see the change it "
-    "promised: check the file, row, or record actually changed, "
-    "not just the exit code."
+    "Never trust a success you cannot see: check the file, row, "
+    "or record actually changed, not just the exit code."
 )
 
 
